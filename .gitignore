@@ -1,0 +1,9 @@
+# downloaded and processed data (public, rebuilt by scripts 01-04)
+data/
+
+# system and R files
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/

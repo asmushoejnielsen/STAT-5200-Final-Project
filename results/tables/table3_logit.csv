@@ -1,0 +1,12 @@
+row,Jardiance,Farxiga,Ozempic
+"Log Part D claims, 2013",0.95 (0.01),0.97 (0.01),1.00 (0.01)
+"Log metformin claims, 2013",1.11 (0.01),1.11 (0.01),1.09 (0.01)
+Log diabetes drug payments up to launch,1.26 (0.01),1.32 (0.01),1.33 (0.01)
+"Log industry payments, 2013",1.05 (0.00),1.04 (0.00),1.01 (0.00)
+"Log industry payments, launch year",1.20 (0.01),1.19 (0.01),1.15 (0.00)
+Endocrinologist,0.79 (0.05),0.75 (0.05),0.70 (0.05)
+Internal medicine,0.86 (0.01),0.80 (0.01),0.78 (0.01)
+Northeast,1.14 (0.03),1.12 (0.03),1.30 (0.04)
+Midwest,1.31 (0.03),1.20 (0.03),1.56 (0.04)
+South,1.67 (0.04),1.65 (0.04),1.99 (0.05)
+Physicians,131545,133728,133238

@@ -1,0 +1,10 @@
+row,Jardiance,Farxiga,Ozempic
+Under $20: effect (SE),2.75 (0.48),0.87 (0.41),2.22 (0.51)
+Under $20: pre-trend test p,0.035,0.001,0.004
+Under $20: physicians,11980,9764,6621
+$20 to under $100: effect (SE),5.05 (0.48),3.17 (0.34) †,4.69 (0.59)
+$20 to under $100: pre-trend test p,0.035,0.001,0.132
+$20 to under $100: physicians,9122,9210,8048
+$100 or more: effect (SE),6.86 (1.04),4.16 (0.68),8.60 (1.09)
+$100 or more: pre-trend test p,0.010,0.026,0.181
+$100 or more: physicians,2088,3694,2404
